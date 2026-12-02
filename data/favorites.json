@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-12-02",
  "items": [
+  {
+   "id": "robotics-lab",
+   "title": "Robotics Lab（8 塊開發板 3D 拆解組裝）",
+   "url": "https://robotics-lab-app.vercel.app/",
+   "tag": "教學",
+   "desc": "8 塊常見開發板的 3D 模型：Arduino Uno／Nano／Mega、ESP32 DevKit、NodeMCU、Pi Pico、STM32 Blue Pill、Raspberry Pi 4。可旋轉翻面、找零件（Find the part）、拆成零件盤再一件件焊回去（Assemble it，21 顆零件）。另有工作台可拉線跑電路。",
+   "why": "跟 Learn ESP32 同一條線，但多了「拆解組裝」這一關——正好補我們教新手認板子、認封裝的缺口。它的 3D 模型是程式即時生成（geometry／traces／絲印全用程式畫，沒有現成 3D 檔），我們做教學站可以直接照這個做法。",
+   "lang": "EN",
+   "added": "2026-12-02"
+  },
   {
    "id": "learn-esp32",
    "title": "Learn ESP32",
