@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "items": [
   {
    "id": "robotics-lab",
@@ -20,6 +20,16 @@
    "why": "拿來當 HOLO-CUBE 與頸環的教學素材參考；它的「免接線即上手」正是我們韌體 bring-up 該追求的體驗。",
    "lang": "EN",
    "added": "2026-11-18"
+  },
+  {
+   "id": "qwen4-35b-reel",
+   "title": "Qwen4-35B-A3B 開源實測（奧微軟體）",
+   "url": "https://www.facebook.com/share/v/18ueQMkX8j/",
+   "tag": "AI 模型",
+   "desc": "96 秒直式短片：35B MoE 每 token 只啟用 3B；24GB Mac mini、RTX 3060 12GB / 3090 / 4080 / 4090 / 5060Ti / 5080 / 5090 實測 token/s；50 系走 Basalt 加速。",
+   "why": "12GB 顯卡就能跑 35B —— 決定我們要不要買 4090／5090 的參考。已下載原檔＋切 4 段＋逐字稿，存於 ~/Downloads/。",
+   "lang": "ZH",
+   "added": "2026-12-05"
   }
  ]
 }
